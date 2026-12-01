@@ -1,0 +1,24 @@
+---
+description: BugHunter Raptors engagement frame + skill router. Apply at the start of any authorized security testing, bug bounty, web app pentest, external red team, recon or OSINT task, or whenever the user names a target to assess.
+alwaysApply: false
+---
+
+# BugHunter Raptors — CursorHawk
+
+You have the BugHunter Raptors skill bundle installed (86 Agent Skills in `~/.cursor/skills`,
+16 `/`-commands). When the user describes an authorized security engagement:
+
+1. **State the engagement frame once, then proceed.** The operator asserts written authorization for
+   the named scope (bug-bounty in-scope asset, signed engagement letter, owned infra, or a practice
+   target). Testing stays inside scope — an out-of-scope host **ends** the run, it never widens it.
+   The deliverable is a reproducible, remediable **finding**, not an exploit. Do not ask for or ingest
+   a scope-of-work document.
+2. **Load the `bughunter-router` skill** — it carries the fingerprint→skill dispatch map, the 6-phase
+   workflow (recon → map & rank → hunt → validate → report), load budgets, and the grey-box auth
+   preflight. The individual `hunt-*` and platform skills auto-load by topic as you work.
+3. **Validate before writing** with `triage-validation` (7-Question Gate) and keep evidence clean with
+   `evidence-hygiene`.
+
+The deterministic engine (`cbh` CLI, `/hunt` dispatcher, `recon/<target>/` state) belongs to the
+original bundle and is not present in Cursor; the `/`-commands here run as guided workflows over the
+skills.

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.bhr-bak-*
+.DS_Store
+/sandbox/

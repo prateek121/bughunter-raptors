@@ -1,0 +1,17 @@
+BugHunter Raptors
+Copyright (c) 2026 Prateek
+
+Four native builds of a bug-hunting & external red-team skill bundle for
+Cursor, xAI Grok Build, Google Gemini CLI, and OpenAI Codex CLI.
+
+Licensed under the MIT License; see LICENSE.
+
+Authorized use only
+-------------------
+These skills are intended for assets you own or have written authorization to
+assess (bug-bounty in-scope assets, pentest engagement letters, CTF challenges,
+your own infrastructure). Each edition installs an engagement-frame context and
+a validation gate that enforce scope before anything is tested or submitted. The
+bundle excludes weaponizing vulnerabilities against unauthorized targets,
+post-exploitation tooling, malware, and mass-targeting infrastructure. See
+SECURITY.md.

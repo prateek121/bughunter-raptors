@@ -1,0 +1,32 @@
+{
+  "name": "bughunter-osprey",
+  "version": "1.0.0",
+  "description": "BugHunter Raptors — GeminiOsprey: 86 bug-hunting & external red-team Agent Skills, 16 workflow commands, and the HackerOne MCP. Skills auto-load by topic; commands run as /name.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "hackerone": {
+      "command": "python3",
+      "args": ["${extensionPath}/mcp/hackerone/server.py"],
+      "cwd": "${extensionPath}",
+      "env": {
+        "HACKERONE_API_USERNAME": "",
+        "HACKERONE_API_TOKEN": ""
+      },
+      "timeout": 30000
+    }
+  },
+  "settings": [
+    {
+      "name": "HackerOne API username",
+      "description": "Optional. Only for HackerOne work — lets the HackerOne MCP read your private programs and your own reports. Public tools (scope, duplicate search) work without it.",
+      "envVar": "HACKERONE_API_USERNAME",
+      "sensitive": false
+    },
+    {
+      "name": "HackerOne API token",
+      "description": "Optional. Pairs with the username; create it under HackerOne Settings > API Token.",
+      "envVar": "HACKERONE_API_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
