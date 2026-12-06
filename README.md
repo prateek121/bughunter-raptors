@@ -1,5 +1,7 @@
 # 🦅 BugHunter Raptors
 
+[Report a vulnerability in this project privately](SECURITY.md#reporting-a-vulnerability-in-this-project)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Editions: 4](https://img.shields.io/badge/editions-4-blue)
 ![Skills: 86](https://img.shields.io/badge/skills-86-blue)
