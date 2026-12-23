@@ -6,7 +6,7 @@
 ![Editions: 4](https://img.shields.io/badge/editions-4-blue)
 ![Skills: 86](https://img.shields.io/badge/skills-86-blue)
 ![Commands: 16](https://img.shields.io/badge/commands-16-blue)
-![Tests: passing](https://img.shields.io/badge/tests-passing-brightgreen)
+[![Tests](https://github.com/prateek121/bughunter-raptors/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/prateek121/bughunter-raptors/actions/workflows/ci.yml)
 
 **One bug-hunting & external red-team skill bundle, built natively for four agent harnesses.** The same
 86-skill knowledge base — web/vuln-class `hunt-*` skills, enterprise platform attack chains, recon/OSINT,
